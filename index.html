@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The District 5 Record — Nikki Fortunato Bas</title>
+  <meta name="description" content="A student civic briefing on Alameda County Supervisor Nikki Fortunato Bas: the 425-vote mandate, the recorded call with Andy Duong, the 2021 police budget, and the Santa Rita Jail video.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%239d1c1c'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,560;0,9..144,680;1,9..144,560&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,460&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #e4ddd0;
+      --sheet: #f6f1e7;
+      --ink: #1b1714;
+      --faint: #5c554c;
+      --line: #d2c8b8;
+      --red: #9d1c1c;
+      --red-deep: #6f1212;
+      --slate: #243044;
+      --slate-soft: #e7ebf0;
+      --shadow: 0 24px 60px rgba(48, 36, 22, 0.12);
+      --measure: 40rem;
+      --wide: 68rem;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 500px at 10% -10%, rgba(157, 28, 28, 0.06), transparent 50%),
+        var(--bg);
+      font-family: "Source Serif 4", "Iowan Old Style", Palatino, Georgia, serif;
+      font-size: 1.125rem;
+      line-height: 1.6;
+      color-scheme: light;
+    }
+
+    a { color: var(--red-deep); text-underline-offset: 0.18em; }
+    a:hover { color: var(--red); }
+    :focus-visible {
+      outline: 2px solid var(--red);
+      outline-offset: 3px;
+    }
+
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -4rem;
+      background: var(--ink);
+      color: white;
+      padding: 0.5rem 0.8rem;
+      z-index: 10;
+    }
+    .skip:focus { top: 1rem; }
+
+    .wrap {
+      width: min(var(--wide), calc(100% - 2rem));
+      margin: 1.25rem auto 3rem;
+      background: var(--sheet);
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(80, 60, 30, 0.12);
+    }
+
+    .mast {
+      padding: clamp(1.5rem, 4vw, 3.25rem) clamp(1.25rem, 4vw, 3.5rem) 0;
+      border-bottom: 1px solid var(--ink);
+    }
+    .mast-top, .kicker, .nav a, .label, .sources-line, .exhibit header, .cite, footer, .monument small, figcaption, .said h3 {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+    }
+    .mast-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
+    .kicker {
+      margin: 1.75rem 0 0.75rem;
+      color: var(--red);
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    h1, h2, h3 { font-family: Fraunces, Georgia, serif; font-weight: 560; letter-spacing: -0.03em; }
+    h1 {
+      margin: 0;
+      max-width: 16ch;
+      font-size: clamp(2.7rem, 6.4vw, 5.4rem);
+      line-height: 0.92;
+      font-weight: 680;
+    }
+    .deck {
+      max-width: 42rem;
+      margin: 1.25rem 0 0;
+      font-size: 1.25rem;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(16rem, 0.8fr);
+      gap: clamp(1.5rem, 4vw, 3.5rem);
+      align-items: end;
+      padding-bottom: 2rem;
+    }
+    .monument { text-align: right; padding-bottom: 0.25rem; }
+    .monument strong {
+      display: block;
+      font-family: Fraunces, Georgia, serif;
+      font-weight: 680;
+      font-size: clamp(5.5rem, 12vw, 8.5rem);
+      line-height: 0.8;
+      letter-spacing: -0.045em;
+      color: var(--red);
+    }
+    .monument small {
+      display: block;
+      margin-top: 0.85rem;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      display: flex;
+      gap: 0.25rem 1.25rem;
+      flex-wrap: wrap;
+      padding: 0.8rem clamp(1.25rem, 4vw, 3.5rem);
+      background: rgba(246, 241, 231, 0.94);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(8px);
+    }
+    nav a {
+      color: var(--faint);
+      text-decoration: none;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    nav a:hover, nav a.is-on { color: var(--red); }
+
+    main { padding: clamp(1.5rem, 4vw, 3.25rem) clamp(1.25rem, 4vw, 3.5rem) 1rem; }
+    section { padding: 2.75rem 0 0.5rem; border-top: 1px solid var(--line); }
+    section:first-child { border-top: 0; padding-top: 0.5rem; }
+    .label {
+      margin: 0 0 0.6rem;
+      color: var(--red);
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    h2 {
+      margin: 0 0 1rem;
+      font-size: clamp(2rem, 4vw, 3.1rem);
+      line-height: 1.02;
+      max-width: 18ch;
+    }
+    .prose { max-width: var(--measure); }
+    .prose p { margin: 0 0 1rem; }
+    .prose strong { font-weight: 600; }
+
+    .ballot { margin: 1.75rem 0 0.5rem; max-width: 46rem; }
+    .track {
+      display: flex;
+      min-height: 4.5rem;
+      border: 1px solid var(--ink);
+      overflow: hidden;
+    }
+    .slice {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 0.55rem 0.7rem;
+      min-width: 0;
+    }
+    .slice span, .slice b {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .slice b { font-size: 0.95rem; letter-spacing: 0; font-weight: 500; }
+    .slice.bas { flex: 5015; background: var(--red); color: #f8efe8; }
+    .slice.opp { flex: 4985; background: var(--slate); color: #e7ebf0; }
+    figcaption {
+      margin-top: 0.7rem;
+      color: var(--faint);
+      font-size: 0.75rem;
+      letter-spacing: 0.02em;
+      line-height: 1.45;
+    }
+
+    .exhibit {
+      margin: 1.5rem 0 1.25rem;
+      max-width: 46rem;
+      background: #fbf8f2;
+      border: 1px solid var(--ink);
+      padding: 1.1rem 1.2rem 1.2rem;
+    }
+    .exhibit header {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--faint);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 0.7rem;
+    }
+    .exhibit h3 {
+      margin: 0.9rem 0 0.8rem;
+      font-size: 1.35rem;
+      max-width: none;
+      line-height: 1.2;
+    }
+    .dialogue { margin: 0; }
+    .dialogue p { margin: 0 0 0.85rem; }
+    .who {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--red);
+      display: block;
+      margin-bottom: 0.15rem;
+    }
+    .exhibit .note {
+      margin: 0.4rem 0 0;
+      padding-top: 0.8rem;
+      border-top: 1px solid var(--line);
+      color: var(--faint);
+      font-size: 0.98rem;
+    }
+
+    .said {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      margin: 1.5rem 0;
+      max-width: 52rem;
+      border: 1px solid var(--ink);
+    }
+    .said article { padding: 1.15rem 1.2rem 1.3rem; }
+    .said article + article { border-left: 1px solid var(--ink); background: #efe7da; }
+    .said h3 {
+      margin: 0 0 0.8rem;
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--red);
+    }
+    .said p { margin: 0 0 0.75rem; }
+    .said p:last-child { margin: 0; }
+    .said .big {
+      font-family: Fraunces, Georgia, serif;
+      font-size: 1.65rem;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin: 0 0 0.8rem;
+    }
+
+    blockquote.pull {
+      margin: 1.5rem 0;
+      max-width: 46rem;
+      padding: 0.2rem 0 0.2rem 1.1rem;
+      border-left: 4px solid var(--red);
+    }
+    blockquote.pull p {
+      margin: 0;
+      font-family: Fraunces, Georgia, serif;
+      font-weight: 560;
+      font-size: clamp(1.7rem, 3vw, 2.35rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+    }
+    blockquote.pull footer {
+      margin-top: 0.7rem;
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
+
+    .exchange {
+      margin: 1.25rem 0 1.5rem;
+      max-width: 40rem;
+    }
+    .exchange p {
+      margin: 0;
+      padding: 0.95rem 1rem;
+    }
+    .exchange p + p { border-top: 1px solid var(--line); }
+    .exchange .fed { background: var(--slate); color: #f2f4f7; }
+    .exchange .bas { background: var(--red); color: #f8efe8; }
+    .exchange b {
+      display: block;
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      opacity: 0.8;
+      margin-bottom: 0.3rem;
+    }
+
+    ul.clean { margin: 0 0 1rem; padding-left: 1.15rem; max-width: var(--measure); }
+    ul.clean li { margin: 0 0 0.45rem; }
+    ul.clean li::marker { color: var(--red); }
+
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.8rem;
+      margin: 1.25rem 0 0.5rem;
+      max-width: 52rem;
+    }
+    .actions a {
+      display: block;
+      text-decoration: none;
+      color: var(--ink);
+      border: 1px solid var(--line);
+      padding: 0.95rem 1rem 1rem;
+      background: #fbf8f2;
+    }
+    .actions a:hover { border-color: var(--ink); }
+    .actions small {
+      display: block;
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 0.3rem;
+    }
+    .actions span { display: block; font-size: 1.05rem; line-height: 1.35; }
+
+    .sources-line {
+      margin: 1.25rem 0 0;
+      max-width: 46rem;
+      color: var(--faint);
+      font-size: 0.75rem;
+      line-height: 1.5;
+      letter-spacing: 0.01em;
+    }
+    .sources-line a { color: var(--faint); }
+
+    .bib { list-style: none; margin: 1rem 0 0; padding: 0; max-width: 48rem; }
+    .bib li {
+      margin: 0 0 0.85rem;
+      padding-left: 2rem;
+      text-indent: -2rem;
+      font-size: 0.98rem;
+    }
+    .bib b {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-weight: 500;
+      color: var(--red);
+      margin-right: 0.35rem;
+    }
+
+    footer.colophon {
+      margin-top: 2.5rem;
+      padding: 1.4rem clamp(1.25rem, 4vw, 3.5rem) 2rem;
+      border-top: 1px solid var(--ink);
+      color: var(--faint);
+      font-size: 0.95rem;
+    }
+    footer.colophon p { margin: 0 0 0.6rem; max-width: 42rem; }
+
+    @media (max-width: 800px) {
+      .hero, .said, .actions { grid-template-columns: 1fr; }
+      .monument { text-align: left; }
+      .said article + article { border-left: 0; border-top: 1px solid var(--ink); }
+      .slice span { display: none; }
+      .mast-top { flex-direction: column; gap: 0.25rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the record</a>
+  <div class="wrap">
+    <header class="mast">
+      <div class="mast-top">
+        <span>The District 5 Record</span>
+        <span>Alameda County · 15 Dec 2026</span>
+      </div>
+      <div class="hero">
+        <div>
+          <p class="kicker">A student civic briefing · Not a government site</p>
+          <h1>Nikki Fortunato Bas is bad for democracy.</h1>
+          <p class="deck">She won a county supervisor seat by 425 votes. The public record since then shows a private call with an indicted contractor, two incompatible stories about the same police budget, and a video in which she says county rules override federal law.</p>
+        </div>
+        <p class="monument">
+          <strong>425</strong>
+          <small>Vote margin · District 5 · 2024</small>
+        </p>
+      </div>
+    </header>
+
+    <nav aria-label="Sections">
+      <a href="#margin">The margin</a>
+      <a href="#call">The call</a>
+      <a href="#budget">The budget</a>
+      <a href="#law">The law</a>
+      <a href="#do">What to do</a>
+      <a href="#sources">Sources</a>
+    </nav>
+
+    <main id="main">
+      <section id="margin">
+        <p class="label">01 — The mandate</p>
+        <h2>Half the district, plus 425 people.</h2>
+        <div class="prose">
+          <p>Nikki Fortunato Bas represents Albany, Berkeley, Emeryville, Piedmont, and North, West, and downtown Oakland on the Alameda County Board of Supervisors. She took office in January 2025 after the closest countywide race on the November 2024 ballot.</p>
+          <p>The Registrar of Voters certified the result on December 5, 2024. Bas received 71,207 votes. John J. Bauters received 70,782. That is 50.15 percent to 49.85 percent, out of 141,989 ballots. The entire election is the width of one precinct’s late mail.</p>
+        </div>
+        <figure class="ballot">
+          <div class="track" role="img" aria-label="Certified result: Nikki Fortunato Bas 50.15 percent, John J. Bauters 49.85 percent.">
+            <div class="slice bas"><span>Nikki Fortunato Bas</span><b>50.15%</b></div>
+            <div class="slice opp"><span>John J. Bauters</span><b>49.85%</b></div>
+          </div>
+          <figcaption>71,207 to 70,782. Certified final results, Alameda County Registrar of Voters, December 5, 2024. Berkeleyside put registered voters in the district at 212,684. The margin is three-tenths of one percent of ballots cast.</figcaption>
+        </figure>
+        <div class="prose">
+          <p>A win is a win. She holds the office. Democracy’s next demand is proportion. A supervisor elected by 425 votes owes the other 70,782 voters a public record they can audit: straight descriptions of votes, daylight on who asks for official favors, and legal claims that survive contact with the law.</p>
+          <p>The rest of this page is that audit. She has not been charged with a crime. This briefing does not accuse her of one.</p>
+        </div>
+        <p class="sources-line">Sources: <a href="https://alamedacountyca.gov/rovresults/252/">Alameda County certified results</a> · <a href="https://www.berkeleyside.org/2024/11/05/election-results-berkeley-alameda-county">Berkeleyside</a></p>
+      </section>
+
+      <section id="call">
+        <p class="label">02 — The call</p>
+        <h2>Four days before the primary, she said she would follow up right now.</h2>
+        <div class="prose">
+          <p>On March 1, 2024, Bas was Oakland City Council president and four days from the primary for this seat. She took a phone call from Andy Duong. His family company, California Waste Solutions, held Oakland’s curbside recycling contract and was trying to keep a deal for city land at the former Oakland Army Base from expiring.</p>
+          <p>Federal prosecutors later seized the recording from Duong’s phone. They filed a transcript in the bribery case against former Mayor Sheng Thao, her partner Andre Jones, and David and Andy Duong. The call ran 4 minutes and 20 seconds.</p>
+          <p>The Oaklandside reported the order of the conversation. Duong first asked about thousands of dollars in campaign contributions he had helped raise for Bas. Then he asked her to put a lease extension on the council agenda, and to do it without the $425,000 fee the city could charge his company.</p>
+        </div>
+
+        <article class="exhibit">
+          <header>
+            <span>N.D. Cal. · United States v. Thao et al.</span>
+            <span>No. 4:25-cr-0003-YGR</span>
+          </header>
+          <h3>From the government’s transcript of the March 1, 2024 call.</h3>
+          <div class="dialogue">
+            <p><span class="who">Andy Duong</span> I spoke with Sheng earlier, and she asked me to check in to see if you can help put one of the items on the agenda, since you’re the Rules Committee and you’re president of council, before the 21st… we should title it like “North Gateway Extension Without Fee.”</p>
+            <p><span class="who">Nikki Fortunato Bas</span> Yeah, the DDA, the LDDA extension, yup. Okay. I’ll follow up on this right now.</p>
+          </div>
+          <p class="note">Duong told her Thao supported the extension and that the Rules Committee had to get it on the agenda. Bas said David Duong, Andy’s father, had already emailed her about it.</p>
+        </article>
+
+        <div class="prose">
+          <p>Prosecutors argued the Army Base project was one of the things Thao had allegedly promised the Duongs, and that Duong used his connection to the mayor as leverage. They offered the recording because he then asked the council president to move that item. Bas is not a defendant. The Oaklandside and KQED both report she has not been accused of wrongdoing.</p>
+          <p>Her answer to KQED: the council never voted on the request, and she forwarded it to city staff “as I do with all constituent matters.” The Oaklandside found the council did not take up the extension after the call. In May 2025 the city administration terminated the company’s lease and development agreement for the site.</p>
+          <p>Hold those facts together. A contractor who was bundling money into her campaign asked the council president, by name and title, to schedule a no-fee land deal his indicted circle wanted. She did not say no. She said she would follow up on it right now. Voters in the March primary, and again in November, did not have the tape. Federal prosecutors published it in 2026, after she had already been sworn in.</p>
+          <p>That is the democratic injury. Oversight that shows up inside someone else’s criminal case, two years late, is oversight that never reached the electorate in time.</p>
+        </div>
+        <p class="sources-line">Sources: <a href="https://oaklandside.org/2026/09/21/indicted-oakland-businessman-bundled-money-for-nikki-bas-2024-supervisor-campaign/">The Oaklandside, Sept. 21, 2026</a> · <a href="https://www.kron4.com/wp-content/uploads/sites/11/2026/12/show_temp-2.pdf">U.S. supplemental proffer (PDF via KRON4)</a> · <a href="https://www.kqed.org/news/12101387/sheng-thao-case-recordings-reveal-taped-phone-calls-fbi-informant-appearing-to-describe-bribes">KQED</a></p>
+      </section>
+
+      <section id="budget">
+        <p class="label">03 — The budget</p>
+        <h2>One vote. Two public stories.</h2>
+        <div class="prose">
+          <p>In June 2021, as council president, Bas rewrote Mayor Libby Schaaf’s police budget. The council passed her amendments on June 24. Relative to what the mayor had proposed, the vote did three things:</p>
+        </div>
+        <ul class="clean">
+          <li>Cut two of the six police academies Schaaf had requested.</li>
+          <li>Froze vacant officer posts in units that answer 911 calls — about 50 positions compared with the mayor’s plan, taking effect in July 2022.</li>
+          <li>Shifted roughly $18 million the mayor had intended for the police department into violence prevention and other non-police programs.</li>
+        </ul>
+        <div class="prose">
+          <p>At the June 14 press conference unveiling the plan, with Councilmembers Carroll Fife, Noel Gallo, and Dan Kalb beside her, Bas called it “the start of a clear path towards community safety infrastructure.” She said the frozen 911 posts would not harm safety because about 75 percent of calls were low-level and non-criminal: false alarms, blocked driveways, noise.</p>
+          <p>Eight days after the vote, the same four councilmembers sent Schaaf and the police chief a letter. The headline they released: “No Cuts to Policing Made.”</p>
+        </div>
+
+        <div class="said">
+          <article>
+            <h3>June 14, 2021 · Press conference</h3>
+            <p class="big">About $18 million off the mayor’s police plan. Two academies gone.</p>
+            <p>Bas described a clear path away from policing as the default, and said residents would not feel the loss of the 911 posts she was freezing.</p>
+          </article>
+          <article>
+            <h3>July 1, 2021 · Letter to the mayor</h3>
+            <p class="big">“No cuts to policing made.” Budget up $38.5 million.</p>
+            <p>Against the prior two-year cycle, police spending rose from about $635 million to about $674 million. Six percent. They told the mayor to stop “fear-inciting” descriptions of the vote.</p>
+          </article>
+        </div>
+
+        <div class="prose">
+          <p>Both numbers can be constructed out of the budget. They measure different things. June compares her plan with the mayor’s proposal. July compares the new two-year total with the previous cycle, after pandemic adjustments had already lowered that older baseline. The Oaklandside wrote on June 25 that the council had not defunded the department in the cartoon sense. It had kept police spending near historic levels, spent the increase elsewhere, and decided to train and field fewer officers than the mayor, the city administrator, and the chief said the city needed.</p>
+          <p>City Administrator Ed Reiskin told the council the academy cuts would leave Oakland unable to fill Ceasefire and investigations positions as officers left. Schaaf’s warning was about officers who respond to 911 calls. Bas’s July letter treated that warning as rhetoric.</p>
+          <p>A public safety budget is a public fact. The official holding the gavel owes the city one description of it, with the baseline spoken out loud. She offered a celebration, then a denial, and let the audience reconcile them.</p>
+        </div>
+        <p class="sources-line">Sources: <a href="https://oaklandside.org/2021/06/14/oakland-city-council-president-proposes-trimming-18-million-from-police-department-budget/">Oaklandside, June 14, 2021</a> · <a href="https://oaklandside.org/2021/06/25/oakland-2021-2023-budget-defund-police-alternatives-violence-prevention/">Oaklandside, June 25, 2021</a> · <a href="https://www.nbcbayarea.com/news/local/oakland-community-city-council-debate-over-police-budget-at-virtual-meeting/2578702/">NBC Bay Area</a> · <a href="https://www.postnewsgroup.com/no-cuts-to-policing-made-oakland-police-budget-is-increasing-by-38-5-million-or-6-say-councilmembers/">Post News Group</a></p>
+      </section>
+
+      <section id="law">
+        <p class="label">04 — The law</p>
+        <h2>“That’s how it works.” It isn’t.</h2>
+        <div class="prose">
+          <p>In November 2026 Bas posted video of herself confronting Immigration and Customs Enforcement officers at Santa Rita Jail in Dublin. Alameda County had declared county property an “ICE-free zone” and sent the agency a cease-and-desist letter. Bas helped write the policy. In the lobby she held the letter up and told officers they needed a judicial warrant and had to leave.</p>
+        </div>
+        <div class="exchange" aria-label="Exchange reported by KTVU from Bas’s video">
+          <p class="fed"><b>ICE officer</b> That’s not how it works. Alameda County does not override federal.</p>
+          <p class="bas"><b>Supervisor Bas</b> That’s how it works.</p>
+        </div>
+        <div class="prose">
+          <p>KTVU reported two outcomes from that day. One man officers were questioning turned out to be a U.S. citizen, and he was not detained. Later, a second man being released from custody was taken. Bas told the station she was angry, that officers were ignoring the county’s control of its property, and that they were waiting in the parking lot to take people.</p>
+          <p>Protecting a citizen from a stop he should not have been in is a legitimate use of a supervisor’s voice. The sentence she chose to stand on is a different matter. County policy does not cancel federal law.</p>
+          <p>The Oaklandside looked at this in December 2026. Local police in California can refuse to help civil immigration enforcement. They cannot block federal agents from carrying it out. Sheriff Yesenia Sanchez told the Board of Supervisors that the regional ICE official answered the county’s letter by invoking the Supremacy Clause. She said she would not put deputies in a physical confrontation with federal agents who have already refused to leave. The county’s own top cop does not describe Bas’s sentence as the way it works.</p>
+          <p>People standing in that lobby needed the true version. A letter can state the county’s policy. It cannot, by being waved, strip federal officers of federal authority. Telling residents otherwise is a story that collapses the moment someone is actually detained — which is what happened later the same day.</p>
+        </div>
+        <blockquote class="pull">
+          <p>Self-government runs on descriptions that survive the records.</p>
+          <footer>The margin, the tape, the budget, the video</footer>
+        </blockquote>
+        <div class="prose">
+          <p>Add it up. A 425-vote win. A contractor who bundled her contributions, asking her to schedule his company’s land deal, and an immediate yes. A police budget sold as a cut and then as no cut at all. A supervisor on her own video, informing a federal officer that the county outranks the United States.</p>
+          <p>None of that is an indictment. Together it is a record of someone who treats democratic constraints — close elections, conflicts, plain language, and higher law — as obstacles to talk past. District 5 is half the people who voted for someone else. They are entitled to a supervisor who does not make them reconstruct the truth from court exhibits.</p>
+        </div>
+        <p class="sources-line">Sources: <a href="https://www.ktvu.com/news/alameda-county-supervisor-confronts-ice-santa-rita-jail">KTVU, Nov. 24, 2026</a> · <a href="https://oaklandside.org/2026/12/09/ice-free-zones-santa-rita-jail-alameda-county-immigration/">The Oaklandside, Dec. 9, 2026</a></p>
+      </section>
+
+      <section id="do">
+        <p class="label">05 — Citizens</p>
+        <h2>The record is public. Use it.</h2>
+        <div class="prose">
+          <p>District 5 includes Albany, Berkeley, Emeryville, Piedmont, and North, West, and downtown Oakland. If you live there, the useful moves are ordinary and on the record.</p>
+        </div>
+        <div class="actions">
+          <a href="https://alamedacountyca.gov/rovresults/252/">
+            <small>Count</small>
+            <span>Read the certified canvass yourself. The margin is a primary source, not a slogan.</span>
+          </a>
+          <a href="https://www.kron4.com/wp-content/uploads/sites/11/2026/12/show_temp-2.pdf">
+            <small>Filing</small>
+            <span>Read the federal proffer. The quote on this page is from the government’s transcript.</span>
+          </a>
+          <a href="https://district5.alamedacountyca.gov/">
+            <small>Office</small>
+            <span>Write Supervisor Bas’s District 5 office and ask for her account of the call in her own words.</span>
+          </a>
+          <a href="https://www.acgov.org/board/">
+            <small>Meeting</small>
+            <span>Speak at Board of Supervisors public comment. The calendar and agenda are posted by the clerk.</span>
+          </a>
+          <a href="https://acvote.alamedacountyca.gov/acvote-assets/04_resources/PDFs/Procedures%20for%20Recalling%20Alameda%20County%20Officers%20web_508.pdf">
+            <small>Recall law</small>
+            <span>California allows a recall without a criminal conviction. The county publishes the legal steps.</span>
+          </a>
+          <a href="#sources">
+            <small>This page</small>
+            <span>This is not a petition, a signature sheet, or legal advice. Footnotes beat adjectives.</span>
+          </a>
+        </div>
+        <div class="prose" style="margin-top:1.25rem">
+          <p>If you circulate a recall, the Registrar has to approve the petition format before anyone signs, and every factual sentence on it has to be one you can defend. Start from the documents linked here. Leave out anything you cannot source. Her family is not part of this record and does not belong on a flyer.</p>
+        </div>
+      </section>
+
+      <section id="sources">
+        <p class="label">06 — Bibliography</p>
+        <h2>What this page will stand on.</h2>
+        <ol class="bib">
+          <li><b>01</b> Alameda County Registrar of Voters, certified final results, General Election, November 5, 2024, updated December 5, 2024. Supervisor, 5th District: Bas 71,207 (50.15%), Bauters 70,782 (49.85%). <a href="https://alamedacountyca.gov/rovresults/252/">alamedacountyca.gov/rovresults/252</a></li>
+          <li><b>02</b> Berkeleyside, “Berkeley and Alameda County election results 2024.” District 5 registered voters: 212,684. Margin: 425 votes. <a href="https://www.berkeleyside.org/2024/11/05/election-results-berkeley-alameda-county">berkeleyside.org</a></li>
+          <li><b>03</b> Eli Wolfe, Natalie Orenstein, and Darwin BondGraham, “Indicted Oakland businessman bundled money for Nikki Fortunato Bas’ 2024 supervisor campaign,” The Oaklandside, September 21, 2026. <a href="https://oaklandside.org/2026/09/21/indicted-oakland-businessman-bundled-money-for-nikki-bas-2024-supervisor-campaign/">oaklandside.org</a></li>
+          <li><b>04</b> United States’ Supplemental Proffer re Relevance of Recorded Call Between Andy Duong and Nikki Fortunato Bas, Case No. 4:25-cr-0003-YGR (N.D. Cal.). Transcript excerpt as published by KRON4. <a href="https://www.kron4.com/wp-content/uploads/sites/11/2026/12/show_temp-2.pdf">PDF</a></li>
+          <li><b>05</b> KQED, “Sheng Thao Case: Recordings Reveal Taped Phone Calls.” Includes Bas’s emailed statement that she forwarded the inquiry to staff. <a href="https://www.kqed.org/news/12101387/sheng-thao-case-recordings-reveal-taped-phone-calls-fbi-informant-appearing-to-describe-bribes">kqed.org</a></li>
+          <li><b>06</b> The Oaklandside, June 14, 2021, Bas’s proposed amendments: two academies, vacant tactical posts, about $18 million. <a href="https://oaklandside.org/2021/06/14/oakland-city-council-president-proposes-trimming-18-million-from-police-department-budget/">oaklandside.org</a></li>
+          <li><b>07</b> The Oaklandside, June 25, 2021, what passed: academies cut from six to four, about 50 positions frozen against the mayor’s plan, top-line police spending still up. <a href="https://oaklandside.org/2021/06/25/oakland-2021-2023-budget-defund-police-alternatives-violence-prevention/">oaklandside.org</a></li>
+          <li><b>08</b> NBC Bay Area, June 25, 2021. Council vote, 6–2, on Bas’s amendments. <a href="https://www.nbcbayarea.com/news/local/oakland-community-city-council-debate-over-police-budget-at-virtual-meeting/2578702/">nbcbayarea.com</a></li>
+          <li><b>09</b> Post News Group, July 9, 2021, “No Cuts to Policing Made: Oakland Police Budget Is Increasing by $38.5 Million or 6%.” <a href="https://www.postnewsgroup.com/no-cuts-to-policing-made-oakland-police-budget-is-increasing-by-38-5-million-or-6-say-councilmembers/">postnewsgroup.com</a></li>
+          <li><b>10</b> KTVU, “Alameda County supervisor confronts ICE at Santa Rita Jail,” November 24, 2026. The exchange, the U.S. citizen, and the later arrest. <a href="https://www.ktvu.com/news/alameda-county-supervisor-confronts-ice-santa-rita-jail">ktvu.com</a></li>
+          <li><b>11</b> The Oaklandside, “Alameda County has ‘ICE-free zones.’ But can it enforce them?”, December 9, 2026. <a href="https://oaklandside.org/2026/12/09/ice-free-zones-santa-rita-jail-alameda-county-immigration/">oaklandside.org</a></li>
+          <li><b>12</b> Alameda County Registrar, “Procedures for Recalling County of Alameda Officers.” <a href="https://acvote.alamedacountyca.gov/acvote-assets/04_resources/PDFs/Procedures%20for%20Recalling%20Alameda%20County%20Officers%20web_508.pdf">PDF</a></li>
+        </ol>
+        <div class="prose" style="margin-top:1.5rem">
+          <p>Left out on purpose: her family; anything sourced only to a social-media post; straw-donor allegations that name her committees without an enforcement filing in front of me; and the Oakland schools lead-in-water crisis, which belongs to the school district, not the Board of Supervisors. A briefing that needs those is a weaker briefing.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <p>The District 5 Record is a student civic project, current as of December 15, 2026. It is an argument built from the documents above. It is not affiliated with Alameda County, the Board of Supervisors, or any campaign.</p>
+      <p>If a link dies, the underlying public record controls. Supervisor Bas has not been charged in the Thao case.</p>
+    </footer>
+  </div>
+  <script>
+    const links = document.querySelectorAll('nav a');
+    const sections = [...links].map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const id = '#' + entry.target.id;
+        links.forEach((link) => link.classList.toggle('is-on', link.getAttribute('href') === id));
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach((section) => obs.observe(section));
+  </script>
+</body>
+</html>
